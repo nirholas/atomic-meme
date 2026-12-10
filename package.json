@@ -1,6 +1,27 @@
 {
   "name": "atomic-meme",
   "version": "0.1.0",
+  "description": "Static browser tool that wraps a meme caption or story (plain text) in a SHA-256 hashed JSON payload and shows whether it fits one 4,096-byte Solana transaction v1. Text only: no image upload, no token creation, no launch. Runs locally in the browser.",
+  "keywords": [
+    "solana",
+    "transaction-v1",
+    "memes",
+    "sha256",
+    "json",
+    "wallet-standard",
+    "web-crypto",
+    "static-site",
+    "browser-tool"
+  ],
+  "homepage": "https://nirholas.github.io/atomic-meme/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nirholas/atomic-meme.git"
+  },
+  "bugs": {
+    "url": "https://github.com/nirholas/atomic-meme/issues"
+  },
+  "license": "MIT",
   "private": true,
   "type": "module",
   "scripts": {

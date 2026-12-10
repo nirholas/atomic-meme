@@ -2,7 +2,7 @@
 
 ## Job to be done
 
-Turn an image caption and coin story into one atomic, shareable launch payload.
+Wrap a meme caption or short story (plain text) in a hashed JSON payload and show whether it fits one 4,096-byte Solana transaction v1. Text only: no images, no token creation, no launch.
 
 ## User flow
 

@@ -1,9 +1,9 @@
 cff-version: 1.2.0
 message: If you use this software, please cite it as below.
 title: "atomic-meme"
-abstract: "Turn an image caption and coin story into one atomic, shareable launch payload."
+abstract: "Static browser tool that wraps a meme caption or story (plain text) in a SHA-256 hashed JSON payload and shows whether it fits one 4,096-byte Solana transaction v1. Text only: no image upload, no token creation, no launch. Runs locally in the browser."
 repository-code: "https://github.com/nirholas/atomic-meme"
-url: "https://three.ws"
+url: "https://nirholas.github.io/atomic-meme/"
 authors:
   - name: three.ws
     website: "https://three.ws"
